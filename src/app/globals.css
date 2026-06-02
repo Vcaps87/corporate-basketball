@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  background: #31579b;
+  color: #3f120f;
+}
+
+::selection {
+  background: #f5ce5a;
+  color: #3f120f;
+}
+
+@layer utilities {
+  .brand-grid {
+    background-image: radial-gradient(rgba(241, 232, 222, 0.2) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+}
